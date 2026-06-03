@@ -1,0 +1,66 @@
+/*2*/
+.profileCard {
+    background-color: #EEEEEE;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 300px;
+}
+/*3*/
+.followBtn {
+    background-color: #0171f9;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.followBtn:hover {
+    background-color: #003f8a;
+}
+/*4*/
+ul {
+    list-style: none;
+    padding: 0;
+}
+/*5*/
+.boxRow {
+    display: flex;
+    gap: 20px;
+}
+/*6*/
+.box {
+    width: 100px;
+    height: 100px;
+    /*background-color: #0171f9;*/
+    /* 8 */
+    background-color: var(--mainColor);
+    /* /8 */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*7*/
+@media (max-width: 600px) {
+    .boxRow {
+        flex-direction: column;
+    }
+}
+/*8*/
+:root {
+    --mainColor: #0171F9;
+}
+/*10*/
+a {
+    text-decoration: none;
+    color: #000;  
+    transition: 0.3s;
+}
+a:hover {
+    color: #ff0000;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;  /* drei gleich breite Spalten */
+  gap: 20px;
+}
